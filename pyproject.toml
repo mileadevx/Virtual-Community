@@ -103,7 +103,7 @@ dependencies = [
     "pygel3d==0.5.2",
     "pyglet==2.1.2",
     "pygltflib==1.16.0",
-    "pygments==2.19.1",
+    "pygments==2.20.0",
     "pymap3d==3.1.0",
     "pymeshlab==2023.12.post2",
     "pyopengl==3.1.9",
