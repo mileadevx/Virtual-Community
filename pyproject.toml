@@ -41,7 +41,7 @@ dependencies = [
     "fairscale==0.4.4",
     "faiss-cpu==1.11.0",
     "farama-notifications==0.0.4",
-    "fonttools==4.56.0",
+    "fonttools==4.60.2",
     "freetype-py==2.5.1",
     "fsspec==2025.2.0",
     "ftfy==6.3.1",
