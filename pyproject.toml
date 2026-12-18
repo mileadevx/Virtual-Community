@@ -67,7 +67,7 @@ dependencies = [
     "line-profiler==4.2.0",
     "lit==15.0.7",
     "llvmlite==0.44.0",
-    "lxml==5.3.1",
+    "lxml==6.1.0",
     "markdown-it-py==3.0.0",
     "markupsafe==2.1.5",
     "marshmallow==3.26.1",
